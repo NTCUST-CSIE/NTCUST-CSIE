@@ -1,52 +1,65 @@
-{
+ {
     "115-1": {
         "total": { "income": null, "expense": null, "balance": null },
         "months": [
             {
                 "monthLabel": "2026年 7月",
                 "records": [
-                    { "date": "7/1", "desc": "上屆結餘", "income": 15900, "expense": null, "balance": 15900 }
+                    { "date": "07/01", "desc": "上屆結餘", "income": 15900, "expense": null, "balance": 15900 }
                 ]
             },
             {
                 "monthLabel": "2026年 8月",
                 "records": [
-                    { "date": "8/1", "desc": "上期結餘", "income": 15900, "expense": null, "balance": 15900 },
-                    { "date": "8/12", "desc": "存簿更換印鑑", "income": null, "expense": 50, "balance": 15850 },
-                    { "date": "8/31", "desc": "幹服+匯費", "income": null, "expense": 4630, "balance": 11220 }
+                    { "date": "08/01", "desc": "上期結餘", "income": 15900, "expense": null, "balance": 15900 },
+                    { "date": "08/12", "desc": "存簿更換印鑑", "income": null, "expense": 50, "balance": 15850 },
+                    { "date": "08/31", "desc": "幹服+匯費", "income": null, "expense": 4630, "balance": 11220 }
                 ]
             },
             {
                 "monthLabel": "2026年 9月",
                 "records": [
-                    { "date": "9/29", "desc": "上期結餘", "income": 11220, "expense": null, "balance": 11220 },
-                    { "date": "9/29", "desc": "新生科會費", "income": 91000, "expense": null, "balance": 102220 },
-                    { "date": "9/29", "desc": "二年級補繳科會費", "income": 4800, "expense": null, "balance": 107020 },
-                    { "date": "9/29", "desc": "三年級補繳科會費", "income": 9000, "expense": null, "balance": 116020 },
-                    { "date": "9/29", "desc": "科會會員衣服", "income": 600, "expense": null, "balance": 116620 },
-                    { "date": "9/29", "desc": "非科會會員衣服", "income": 350, "expense": null, "balance": 116970 },
-                    { "date": "9/29", "desc": "匿名贊助", "income": 2500, "expense": null, "balance": 119470 },
-                    { "date": "9/29", "desc": "廠商贊助", "income": 2000, "expense": null, "balance": 121470 }
+                    { "date": "09/29", "desc": "上期結餘", "income": 11220, "expense": null, "balance": 11220 },
+                    { "date": "09/29", "desc": "新生科會費", "income": 91000, "expense": null, "balance": 102220 },
+                    { "date": "09/29", "desc": "二年級補繳科會費", "income": 4800, "expense": null, "balance": 107020 },
+                    { "date": "09/29", "desc": "三年級補繳科會費", "income": 9000, "expense": null, "balance": 116020 },
+                    { "date": "09/29", "desc": "科會會員衣服", "income": 600, "expense": null, "balance": 116620 },
+                    { "date": "09/29", "desc": "非科會會員衣服", "income": 350, "expense": null, "balance": 116970 },
+                    { "date": "09/29", "desc": "匿名贊助", "income": 2500, "expense": null, "balance": 119470 },
+                    { "date": "09/29", "desc": "廠商贊助", "income": 2000, "expense": null, "balance": 121470 }
                 ]
             },
             {
                 "monthLabel": "2026年 10月",
                 "records": [
-                    { "date": "10/1", "desc": "上期結餘", "income": 121470, "expense": null, "balance": 121470 },
-                    { "date": "11/1", "desc": "新生茶會 - 飲料(麥香紅、綠)", "income": null, "expense": 632, "balance": 120838 },
-                    { "date": "11/1", "desc": "新生茶會 - 印刷(卡片)", "income": null, "expense": 30, "balance": 120808 },
-                    { "date": "11/1", "desc": "新生茶會 - 茶會食物(互動糖果)", "income": null, "expense": 198, "balance": 120610 },
-                    { "date": "11/1", "desc": "新生茶會 - 茶會食物(披薩)", "income": null, "expense": 1495, "balance": 119115 },
-                    { "date": "11/1", "desc": "新生茶會 - 茶會食物(烤雞)", "income": null, "expense": 1902, "balance": 117213 },
-                    { "date": "11/1", "desc": "新生茶會 - 冰塊(冰桶)", "income": null, "expense": 336, "balance": 116877 },
-                    { "date": "11/1", "desc": "主題課程 - 印刷費(感謝狀)", "income": null, "expense": 17, "balance": 116860 },
-                    { "date": "11/1", "desc": "主題課程 - 郵資(申請經費）", "income": null, "expense": 28, "balance": 116832 }
+                    { "date": "10/01", "desc": "上期結餘", "income": 121470, "expense": null, "balance": 121470 },
+                    { "date": "10/01", "desc": "新生茶會 - 飲料(麥香紅、綠)", "income": null, "expense": 632, "balance": 120838 },
+                    { "date": "10/01", "desc": "新生茶會 - 印刷(卡片)", "income": null, "expense": 30, "balance": 120808 },
+                    { "date": "10/01", "desc": "新生茶會 - 茶會食物(互動糖果)", "income": null, "expense": 198, "balance": 120610 },
+                    { "date": "10/01", "desc": "新生茶會 - 茶會食物(披薩)", "income": null, "expense": 1495, "balance": 119115 },
+                    { "date": "10/01", "desc": "新生茶會 - 茶會食物(烤雞)", "income": null, "expense": 1902, "balance": 117213 },
+                    { "date": "10/01", "desc": "新生茶會 - 冰塊(冰桶)", "income": null, "expense": 336, "balance": 116877 },
+                    { "date": "10/14", "desc": "主題課程 - 印刷費(感謝狀)", "income": null, "expense": 17, "balance": 116860 },
+                    { "date": "10/20", "desc": "主題課程 - 郵資(申請經費）", "income": null, "expense": 28, "balance": 116832 }
                 ]
             },
             {
                 "monthLabel": "2026年 11月",
                 "records": [
-                    { "date": "11/1", "desc": "上期結餘", "income": null, "expense": null, "balance": null }
+                    { "date": "11/01", "desc": "上期結餘", "income": 116832, "expense": null, "balance": 116832 },
+                    { "date": "11/05", "desc": "新生茶會 - 贊助商感謝狀", "income": null, "expense": 51, "balance": 116781 },
+                    { "date": "11/10", "desc": "科會衣服 - 新生科會衣服", "income": null, "expense": 9920, "balance": 106861 },
+                    { "date": "11/10", "desc": "籃球週 - 企管科合辦費用", "income": null, "expense": 1950, "balance": 104911 },
+                    { "date": "11/10", "desc": "贊助收入 - 匿名贊助", "income": 800, "expense": null, "balance": 105711 },
+                    { "date": "11/16", "desc": "科會費收入 - 新生科會費", "income": 3500, "expense": null, "balance": 109211 },
+                    { "date": "11/19", "desc": "主題課程 - 學員點心", "income": null, "expense": 492, "balance": 108719 },
+                    { "date": "11/19", "desc": "主題課程 - 學員點心", "income": null, "expense": 494, "balance": 108225 },
+                    { "date": "11/19", "desc": "主題課程 - 講師及助教感謝狀", "income": null, "expense": 49, "balance": 108176 },
+                    { "date": "11/19", "desc": "主題課程 - 講師及助教餐費", "income": null, "expense": 360, "balance": 107816 },
+                    { "date": "11/23", "desc": "籃球週 - 報名費用", "income": 600, "expense": null, "balance": 108416 },
+                    { "date": "11/22", "desc": "運動會進場 - 進場加油棒", "income": null, "expense": 345, "balance": 108071 },
+                    { "date": "11/27", "desc": "聖誕晚會 - 畢委會合辦費用", "income": null, "expense": 20030, "balance": 88041 },
+                    { "date": "11/27", "desc": "主題課程 - 郵資(申請經費）", "income": null, "expense": 28, "balance": 88013 }
                 ]
             },
             {
